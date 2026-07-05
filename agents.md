@@ -1,4 +1,4 @@
-# Project Information for Agents
+# Project Information for Agents (Project Owner: Iosif)
 
 ## Overview
 
